@@ -1,0 +1,24 @@
+{
+  "products": [
+    {"ProductID": "P1001", "ProductName": "Smartphone", "Category": "Electronics", "Price": 25000, "LaunchDate": "2022-02-15"},
+    {"ProductID": "P1002", "ProductName": "Laptop", "Category": "Electronics", "Price": 55000, "LaunchDate": "2021-11-10"},
+    {"ProductID": "P1003", "ProductName": "Headphones", "Category": "Electronics", "Price": 3000, "LaunchDate": "2023-01-25"},
+    {"ProductID": "P1004", "ProductName": "Smartwatch", "Category": "Electronics", "Price": 12000, "LaunchDate": "2020-07-05"},
+    {"ProductID": "P1005", "ProductName": "Tablet", "Category": "Electronics", "Price": 18000, "LaunchDate": "2021-05-20"},
+    {"ProductID": "P1006", "ProductName": "Rice", "Category": "Groceries", "Price": 60, "LaunchDate": "2020-02-12"},
+    {"ProductID": "P1007", "ProductName": "Milk", "Category": "Groceries", "Price": 50, "LaunchDate": "2022-06-18"},
+    {"ProductID": "P1008", "ProductName": "Bread", "Category": "Groceries", "Price": 40, "LaunchDate": "2021-09-01"},
+    {"ProductID": "P1009", "ProductName": "Eggs", "Category": "Groceries", "Price": 70, "LaunchDate": "2023-03-10"},
+    {"ProductID": "P1010", "ProductName": "Vegetables", "Category": "Groceries", "Price": 100, "LaunchDate": "2020-11-28"},
+    {"ProductID": "P1011", "ProductName": "T-Shirt", "Category": "Clothing", "Price": 500, "LaunchDate": "2022-04-15"},
+    {"ProductID": "P1012", "ProductName": "Jeans", "Category": "Clothing", "Price": 1500, "LaunchDate": "2021-08-09"},
+    {"ProductID": "P1013", "ProductName": "Jacket", "Category": "Clothing", "Price": 2500, "LaunchDate": "2020-10-30"},
+    {"ProductID": "P1014", "ProductName": "Shoes", "Category": "Clothing", "Price": 2000, "LaunchDate": "2023-02-05"},
+    {"ProductID": "P1015", "ProductName": "Socks", "Category": "Clothing", "Price": 200, "LaunchDate": "2021-12-20"},
+    {"ProductID": "P1016", "ProductName": "Mixer Grinder", "Category": "Home Appliances", "Price": 3500, "LaunchDate": "2020-01-17"},
+    {"ProductID": "P1017", "ProductName": "Washing Machine", "Category": "Home Appliances", "Price": 22000, "LaunchDate": "2021-06-23"},
+    {"ProductID": "P1018", "ProductName": "Refrigerator", "Category": "Home Appliances", "Price": 30000, "LaunchDate": "2022-08-19"},
+    {"ProductID": "P1019", "ProductName": "Microwave", "Category": "Home Appliances", "Price": 10000, "LaunchDate": "2023-05-01"},
+    {"ProductID": "P1020", "ProductName": "Air Conditioner", "Category": "Home Appliances", "Price": 40000, "LaunchDate": "2020-03-15"}
+  ]
+}
